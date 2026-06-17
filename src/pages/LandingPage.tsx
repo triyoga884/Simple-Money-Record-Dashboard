@@ -6,7 +6,7 @@ const { Title, Text } = Typography;
 export default function LandingPage() {
   return (
     <div>
-      <div style={{ marginBottom: 24 }}>
+      <div className="mb-6">
         <Title level={3}>Order Management Dashboard</Title>
         <Text type="secondary">Manage orders, track analytics, and configure system settings from one place.</Text>
       </div>
@@ -29,7 +29,7 @@ export default function LandingPage() {
         </Col>
       </Row>
 
-      <Card style={{ marginTop: 16 }}>
+      <Card className="mt-4">
         <Title level={5}>Quick Actions</Title>
         <Button type="primary">
           <NavLink to="/orders">View Orders</NavLink>

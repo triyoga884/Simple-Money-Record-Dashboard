@@ -48,9 +48,9 @@ export default function App() {
   const location = useLocation();
 
   return (
-    <Layout style={{ minHeight: '100vh' }}>
+    <Layout className="min-h-screen">
       <Sider theme="light">
-        <div style={{ height: 32, margin: 16, background: 'rgba(0, 0, 0, 0.05)', borderRadius: 6 }} />
+        <div className="h-8 m-4 bg-gray-100 rounded-lg" />
         <Menu selectedKeys={[location.pathname]} mode="inline">
           {menuItems.map((item) => (
             <Menu.Item key={item.key} icon={item.icon}>
@@ -68,13 +68,13 @@ export default function App() {
       </Sider>
 
       <Layout>
-        <Header style={{ background: '#fff', padding: '0 24px' }}>
+        <Header className="bg-white px-6">
           <Title level={4} style={{ margin: '16px 0' }}>
             {pageTitles[location.pathname] || 'Order Management'}
           </Title>
         </Header>
 
-        <Content style={{ margin: '24px', background: '#fff', padding: 24, borderRadius: 8 }}>
+        <Content className="m-6 bg-white p-6 rounded-lg">
           <Routes>
             <Route path="/" element={<LandingPage />} />
             <Route path="/orders" element={<OrderManagementDashboard />} />

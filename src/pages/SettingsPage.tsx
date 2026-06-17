@@ -18,7 +18,7 @@ export default function SettingsPage() {
 
   return (
     <div>
-      <div style={{ marginBottom: 24 }}>
+      <div className="mb-6">
         <Title level={3}>Settings</Title>
         <Text type="secondary">Configure notifications, order defaults, and system preferences.</Text>
       </div>

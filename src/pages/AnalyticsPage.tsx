@@ -5,7 +5,7 @@ const { Title, Text } = Typography;
 export default function AnalyticsPage() {
   return (
     <div>
-      <div style={{ marginBottom: 24 }}>
+      <div className="mb-6">
         <Title level={3}>Analytics</Title>
         <Text type="secondary">Track order volume, fulfillment status, and revenue performance.</Text>
       </div>
@@ -28,7 +28,7 @@ export default function AnalyticsPage() {
         </Col>
       </Row>
 
-      <Row gutter={[16, 16]} style={{ marginTop: 16 }}>
+      <Row gutter={[16, 16]} className="mt-4">
         <Col xs={24} md={12}>
           <Card title="Order Status">
             <Progress percent={45} status="active" />

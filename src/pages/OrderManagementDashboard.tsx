@@ -105,7 +105,7 @@ export default function OrderManagementDashboard() {
 
   return (
     <div>
-      <div style={{ display: 'flex', justifyContent: 'flex-end', marginBottom: 16 }}>
+      <div className="flex justify-end mb-4">
         <Button type="primary" icon={<PlusOutlined />} onClick={() => setDrawerVisible(true)}>
           New Order
         </Button>
@@ -137,8 +137,8 @@ export default function OrderManagementDashboard() {
 
           <Form.Item name="status" label="Order Status" rules={[{ required: true }]}>
             <Select>
-              <option value="Processing">Processing</option>
-              <option value="Shipped">Shipped</option>
+              <Select.Option value="Processing">Processing</Select.Option>
+              <Select.Option value="Shipped">Shipped</Select.Option>
             </Select>
           </Form.Item>
 
@@ -152,7 +152,7 @@ export default function OrderManagementDashboard() {
             }
           </Form.Item>
 
-          <Title level={5} style={{ marginTop: 24 }}>Order Items</Title>
+          <Title level={5} className="mt-6">Order Items</Title>
 
           <Form.List
             name="items"
